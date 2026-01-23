@@ -1,0 +1,95 @@
+body {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  color: #333;
+  background-color: white;
+}
+
+.resume {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    max-width: 1000px;
+    margin: 20px auto;
+    background: white;
+    min-height: 100vh;
+    box-shadow: 0 0 10px black;
+}
+
+.side {
+    background-color: #f8f9fa;
+    padding: 30px 20px ;
+    border-right: 1px solid #ddd;
+}
+
+.profile-header {
+  text-align: center;
+}
+
+.profile-img {
+  width: 150px;
+  height: 180px;
+  object-fit: cover;
+  border: 2px solid #2c3e50;
+  border-radius: 4px;
+}
+
+.user-name {
+  font-size: 24px;
+  margin-top: 15px;
+}
+
+.contact-info,
+.social-list,
+.skill-list {
+  font-size: 14px;
+}
+
+.social-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.skill-list {
+  padding-left: 15px;
+}
+
+.skill-level {
+  font-weight: bold;
+  color: #e67e22;
+}
+
+.main-content {
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+h2 {
+  border-bottom: 2px solid #2c3e50;
+  color: #2c3e50;
+  margin-top: 25px;
+  padding-bottom: 5px;
+  text-transform: uppercase;
+  font-size: 18px;
+}
+
+h3 {
+  color: #2c3e50;
+  font-size: 16px;
+  margin-bottom: 10px;
+  margin-top: 20px;
+  text-transform: uppercase;
+
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.project-title {
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 10px;
+  color: #2c3e50;
+  display: inline-block;
+}
